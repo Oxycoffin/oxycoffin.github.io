@@ -6,7 +6,7 @@
   <title>Privacidad — Scam Empire</title>
   <meta name="se-title-es" content="Privacidad — Scam Empire">
   <meta name="se-title-en" content="Privacy Policy — Scam Empire">
-  <meta name="description" content="Política de privacidad de Scam Empire (Lagartija Labs): sin cuenta, datos de juego solo con tu consentimiento, anuncios con recompensa opcionales y compras procesadas por Apple.">
+  <meta name="description" content="Política de privacidad de Scam Empire. Consulta cómo se guardan tu partida y tus invitaciones y cómo borrar tus datos.">
   <meta name="theme-color" content="#e9e2ff">
   <link rel="canonical" href="https://lagartijalabs.com/scamempire/privacy.html">
   <link rel="icon" href="assets/img/icon-512.png" type="image/png">
@@ -35,15 +35,15 @@
 
         <div data-locale="es">
           <h1>Política de privacidad</h1>
-          <p class="meta">Scam Empire · Lagartija Labs · Última actualización: 5 de noviembre de 2026</p>
+          <p class="meta">Scam Empire · Lagartija Labs · Última actualización: 15 de diciembre de 2026</p>
           <div class="summary">
             <strong>En resumen</strong>
             <ul>
-              <li>No necesitas cuenta. Tu partida se guarda solo en tu dispositivo.</li>
+              <li>Tu partida se guarda en tu dispositivo. Puedes jugar sin registrarte. Las invitaciones usan una cuenta anónima solo si las activas.</li>
               <li>No recogemos tu nombre, email, contactos, fotos ni ubicación precisa.</li>
               <li>Los <strong>datos de juego anónimos</strong> (qué tocas, cuánto juegas) se registran <strong>solo si dices «Sí»</strong>, y puedes retirarlo cuando quieras en Ajustes.</li>
               <li>Hay <strong>anuncios con recompensa</strong> gestionados por Google AdMob y sus redes de mediación, que solo ves si tú decides verlos. Serán personalizados únicamente si lo aceptas (formulario de consentimiento donde la ley lo exige y aviso de rastreo de iOS).</li>
-              <li>Las <strong>compras</strong> son opcionales y las procesa Apple: nosotros nunca vemos tus datos de pago.</li>
+              <li>Las <strong>compras</strong> son opcionales. Apple o Google Play las procesan sin darnos tus datos de pago.</li>
             </ul>
           </div>
 
@@ -80,14 +80,20 @@
           <p><strong>Medición de campañas:</strong> si anunciamos el juego en otras plataformas (por ejemplo, TikTok), podemos medir qué anuncio trajo cada instalación con las herramientas de atribución de Apple (SKAdNetwork/AdAttributionKit), que no identifican a nadie, y, solo si permites el rastreo en el aviso de iOS, con el SDK de esa plataforma. Si lo activamos, lo indicaremos aquí con el nombre del proveedor.</p>
 
           <h3>2.4. Compras dentro de la app</h3>
-          <p>Las compras (lingotes, packs y pases) son opcionales y las procesa <strong>Apple</strong> mediante el App Store; nosotros solo recibimos la confirmación de la compra para entregarte el contenido. Nunca vemos tu nombre, tu Apple ID ni tus datos de pago. Las compras no consumibles se pueden recuperar con «Restaurar compras» en la Tienda.</p>
+          <p>Las compras (lingotes, packs y pases) son opcionales. La App Store o Google Play procesa el pago y nos facilita la información de la compra necesaria para entregar y restaurar el contenido. No recibimos tus datos de pago.</p>
 
           <h3>2.5. Notificaciones y valoraciones</h3>
           <p>Si las permites, la app programa <strong>notificaciones locales</strong> en tu propio dispositivo (maletín listo, caja llena, eventos, misiones; como mucho tres). No usamos notificaciones push. De vez en cuando, en un buen momento del juego, podemos pedirte que valores la app con el diálogo de Apple: tu valoración la gestiona Apple y nosotros no sabemos quién la deja.</p>
 
-          <h3>2.6. Lo que no hacemos</h3>
+          <h3 id="invitaciones">2.6. Invitaciones entre amigos</h3>
+          <p>En la versión 1.8.0 y posteriores puedes activar las invitaciones para compartir un código o aceptar uno. Si decides hacerlo, el juego crea una cuenta anónima de Firebase sin nombre, correo ni contraseña. La función usa Firebase Authentication y Cloud Firestore de Google. La base de datos de invitaciones está en Madrid. La partida, el saldo y las compras quedan fuera de este servicio.</p>
+          <p>Para confirmar cada fichaje una vez, guardamos un identificador de cuenta aleatorio, códigos, el cargo y la respuesta elegidos, horas de emisión y fichaje y referencias de los recibos. Los códigos duran siete días. Quien tenga el código podrá usarlo y consultar el cargo, la fecha y el identificador anónimo del emisor. Comparte el código solo con las personas que elijas.</p>
+          <p>La app prepara la imagen en el móvil y abre el menú de compartir del sistema. Tú eliges la aplicación y el destinatario. El código va después de la almohadilla en el enlace y no forma parte de la petición a la página. El servicio de mensajería que elijas gestiona el mensaje y su vista previa según su política.</p>
+          <p><strong>Para borrar la cuenta de invitaciones,</strong> abre Ajustes → Privacidad → «Borrar cuenta de invitaciones» y confirma con conexión a internet. Si no puedes entrar, <a href="support.html?lang=es#borrar-datos">solicita el borrado desde Ayuda</a>.</p>
+
+          <h3>2.7. Lo que no hacemos</h3>
           <ul>
-            <li>No pedimos registro ni inicio de sesión.</li>
+            <li>Para jugar no necesitas registrarte ni iniciar sesión.</li>
             <li>No accedemos a tus fotos, contactos, micrófono, cámara ni ubicación precisa.</li>
             <li>No vendemos tus datos.</li>
             <li>No mostramos anuncios que interrumpan el juego: solo los que tú eliges ver a cambio de un premio.</li>
@@ -95,20 +101,24 @@
 
           <h2>3. Base legal</h2>
           <ul>
-            <li><strong>Datos de juego (Firebase):</strong> tu consentimiento, que puedes retirar en cualquier momento.</li>
+            <li>Las invitaciones se activan con tu consentimiento y puedes retirarlo borrando la cuenta de invitaciones.</li>
+            <li><strong>Analítica de juego (Firebase):</strong> tu consentimiento, que puedes retirar en cualquier momento.</li>
             <li><strong>Anuncios personalizados y uso del identificador publicitario:</strong> tu consentimiento (formulario de Google y aviso de rastreo de iOS). Sin él, los anuncios no son personalizados.</li>
             <li><strong>Compras y datos guardados en tu dispositivo:</strong> son necesarios para prestarte el juego y lo que compras.</li>
           </ul>
 
           <h2>4. Cuánto tiempo los guardamos</h2>
-          <p>En tu dispositivo: hasta que reinicies la partida, retires el consentimiento (borra los eventos guardados) o desinstales la app. En Firebase: un máximo de 14 meses, tras lo cual se eliminan. Cada proveedor publicitario conserva sus datos según su propia política.</p>
+          <p>En tu dispositivo: hasta que reinicies la partida, retires el consentimiento (borra los eventos guardados) o desinstales la app. Los datos de analítica en Firebase se eliminan en un máximo de 14 meses. Cada proveedor publicitario conserva sus datos según su propia política.</p>
+
+          <p>Los códigos caducados se retiran al volver a usar el servicio en el móvil del emisor. Conservamos la cuenta y los registros de invitaciones hasta que pidas su eliminación. Borrar la cuenta elimina los códigos emitidos y tus recibos. La copia del otro jugador conserva el cargo, la respuesta y la hora sin tu identificador. Se conservan las recompensas ya ganadas y los mensajes que hayas enviado. Reiniciar la partida o desinstalar el juego no borra los datos del servicio.</p>
 
           <h2>5. Tus derechos y cómo borrar tus datos</h2>
           <ul>
             <li><strong>Retirar el consentimiento de datos de juego:</strong> Ajustes → Privacidad → desactiva «Compartir datos de juego anónimos». Se dejan de registrar y enviar eventos y se borran los guardados en el dispositivo.</li>
             <li><strong>Anuncios:</strong> Ajustes → Privacidad → «Privacidad de los anuncios» (donde aplica) y Ajustes de iOS → Privacidad → Rastreo.</li>
             <li><strong>Borrar todo lo local:</strong> desinstala la app. Para borrar solo la partida: Ajustes → «Reiniciar partida».</li>
-            <li><strong>Datos ya enviados a Firebase:</strong> escríbenos a <a href="mailto:lagartijalabs@gmail.com">lagartijalabs@gmail.com</a> con el identificador de instalación que verás en Ajustes → Privacidad; los borraremos en un plazo máximo de 30 días.</li>
+            <li><a href="?lang=es#invitaciones">Borrar tu cuenta de invitaciones</a></li>
+            <li><strong>Analítica ya enviada a Firebase:</strong> escríbenos a <a href="mailto:lagartijalabs@gmail.com">lagartijalabs@gmail.com</a> con el identificador de instalación que verás en Ajustes → Privacidad; los borraremos en un plazo máximo de 30 días.</li>
           </ul>
           <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al email anterior, y presentar una reclamación ante la autoridad de protección de datos de tu país (en España, la <a href="https://www.aepd.es" rel="noopener">AEPD</a>).</p>
 
@@ -119,7 +129,7 @@
           <p>El juego no está dirigido a menores de 13 años (o de la edad mínima que fije la ley de tu país) y no recogemos a sabiendas datos de menores. Si crees que un menor nos ha enviado datos, escríbenos y los borraremos.</p>
 
           <h2>8. Tiendas de aplicaciones</h2>
-          <p>Descargas e instalas el juego a través de la App Store (Apple), que trata tus datos según su propia política. Nosotros solo recibimos de Apple estadísticas agregadas de descargas, ventas y fallos, sin datos personales.</p>
+          <p>Descargas el juego en la App Store de Apple o en Google Play. Cada tienda gestiona tus datos según su propia política y nos facilita estadísticas de descargas, ventas y fallos. Las invitaciones funcionan con independencia de tu cuenta de la tienda.</p>
           <p><strong>Game Center:</strong> si tienes sesión en Game Center, el juego envía a Apple tus logros y tus puntuaciones de la clasificación (la fortuna total y lo facturado en la semana, como números) y lee tu puesto para mostrártelo. Lo gestiona Apple con tu cuenta y su política; nosotros no recibimos tu identidad ni tus datos de Game Center. Puedes cerrar la sesión o limitar quién ve tu perfil en Ajustes › Game Center.</p>
 
           <h2>9. Cambios en esta política</h2>
@@ -131,15 +141,15 @@
 
         <div data-locale="en">
           <h1>Privacy Policy</h1>
-          <p class="meta">Scam Empire · Lagartija Labs · Last updated: November 5, 2026</p>
+          <p class="meta">Scam Empire · Lagartija Labs · Last updated: December 15, 2026</p>
           <div class="summary">
             <strong>In short</strong>
             <ul>
-              <li>No account needed. Your game is saved only on your device.</li>
+              <li>Your game is saved on your device. You can play without signing up. Invites use an anonymous account only if you enable them.</li>
               <li>We do not collect your name, email, contacts, photos or precise location.</li>
               <li><strong>Anonymous gameplay data</strong> (what you tap, how long you play) is recorded <strong>only if you say “Yes”</strong>, and you can withdraw it at any time in Settings.</li>
               <li>There are <strong>rewarded ads</strong> managed by Google AdMob and its mediation networks, which you only see if you choose to watch them. They are personalized only if you agree (consent form where the law requires it and the iOS tracking prompt).</li>
-              <li><strong>Purchases</strong> are optional and processed by Apple: we never see your payment details.</li>
+              <li><strong>Purchases</strong> are optional. Apple or Google Play processes them without giving us your payment details.</li>
             </ul>
           </div>
 
@@ -176,14 +186,20 @@
           <p><strong>Campaign measurement:</strong> if we advertise the game on other platforms (for example, TikTok), we may measure which ad brought each install with Apple's attribution tools (SKAdNetwork/AdAttributionKit), which identify no one, and, only if you allow tracking in the iOS prompt, with that platform's SDK. If we turn it on, we will name the provider here.</p>
 
           <h3>2.4. In-app purchases</h3>
-          <p>Purchases (gold bars, packs and passes) are optional and processed by <strong>Apple</strong> through the App Store; we only receive the purchase confirmation to deliver your content. We never see your name, Apple ID or payment details. Non-consumable purchases can be recovered with “Restore purchases” in the Shop.</p>
+          <p>Purchases (gold bars, packs and passes) are optional. The App Store or Google Play processes the payment and provides the purchase information needed to deliver and restore your content. We do not receive your payment details.</p>
 
           <h3>2.5. Notifications and ratings</h3>
           <p>If you allow them, the app schedules <strong>local notifications</strong> on your own device (briefcase ready, cash box full, events, missions; at most three). We do not use push notifications. Now and then, at a good moment in the game, we may ask you to rate the app with Apple's dialog: your rating is handled by Apple and we don't know who leaves it.</p>
 
-          <h3>2.6. What we don't do</h3>
+          <h3 id="invites">2.6. Friend invites</h3>
+          <p>In version 1.8.0 and later you can enable invites to share a code or accept one. If you choose to do so, the game creates an anonymous Firebase account without a name, email or password. This feature uses Google’s Firebase Authentication and Cloud Firestore. The invite database is in Madrid. We keep your game save, balance and purchases out of this service.</p>
+          <p>To confirm each hire once, we store a random account ID, codes, the selected role and reply, issue and hire times and receipt references. Codes expire after seven days. Anyone with the code can use it and look up the role, date and sender’s anonymous ID. Only share the code with people you choose.</p>
+          <p>The game prepares the image on your device and opens the system share sheet. You choose the app and recipient. The code follows the hash sign in the link and is excluded from the web request. Your messaging service handles the message and preview under its own policy.</p>
+          <p><strong>To delete your invite account,</strong> go to Settings → Privacy → “Delete invite account” and confirm while online. If you cannot open the game, <a href="support.html?lang=en#delete-data">request deletion through Support</a>.</p>
+
+          <h3>2.7. What we don't do</h3>
           <ul>
-            <li>No sign-up or log-in.</li>
+            <li>No sign-up or log-in is required to play.</li>
             <li>No access to your photos, contacts, microphone, camera or precise location.</li>
             <li>We do not sell your data.</li>
             <li>No ads that interrupt the game: only the ones you choose to watch for a reward.</li>
@@ -191,20 +207,24 @@
 
           <h2>3. Legal basis</h2>
           <ul>
-            <li><strong>Gameplay data (Firebase):</strong> your consent, which you can withdraw at any time.</li>
+            <li>Invites require your consent. You can withdraw it by deleting the invite account.</li>
+            <li><strong>Gameplay analytics (Firebase):</strong> your consent, which you can withdraw at any time.</li>
             <li><strong>Personalized ads and use of the advertising identifier:</strong> your consent (Google's form and the iOS tracking prompt). Without it, ads are not personalized.</li>
             <li><strong>Purchases and data stored on your device:</strong> necessary to provide the game and what you buy.</li>
           </ul>
 
           <h2>4. How long we keep it</h2>
-          <p>On your device: until you reset the game, withdraw consent (which deletes the stored events) or uninstall the app. In Firebase: up to 14 months, after which it is deleted. Each advertising provider retains its data under its own policy.</p>
+          <p>On your device: until you reset the game, withdraw consent (which deletes the stored events) or uninstall the app. Gameplay analytics data in Firebase is deleted within 14 months. Each advertising provider retains its data under its own policy.</p>
+
+          <p>Expired codes are removed when the sender’s device reconnects to the service. We keep the account and invite records until you request deletion. Deleting your account removes the codes you issued and your receipts. The other player’s copy retains the role, reply and date without your ID. Earned rewards and messages you already sent remain. Resetting the game or uninstalling it does not erase the service records.</p>
 
           <h2>5. Your rights and how to delete your data</h2>
           <ul>
             <li><strong>Withdraw consent for gameplay data:</strong> Settings → Privacy → turn off “Share anonymous game data”. Events stop being recorded and sent, and those stored on the device are deleted.</li>
             <li><strong>Ads:</strong> Settings → Privacy → “Ad privacy” (where applicable) and iOS Settings → Privacy → Tracking.</li>
             <li><strong>Delete everything local:</strong> uninstall the app. To delete only the saved game: Settings → “Reset game”.</li>
-            <li><strong>Data already sent to Firebase:</strong> email <a href="mailto:lagartijalabs@gmail.com">lagartijalabs@gmail.com</a> with the installation identifier shown in Settings → Privacy; we will delete it within 30 days.</li>
+            <li><a href="?lang=en#invites">Delete your invite account</a></li>
+            <li><strong>Analytics data already sent to Firebase:</strong> email <a href="mailto:lagartijalabs@gmail.com">lagartijalabs@gmail.com</a> with the installation identifier shown in Settings → Privacy; we will delete it within 30 days.</li>
           </ul>
           <p>You can exercise your rights of access, rectification, erasure, objection, restriction and portability by writing to the email above, and lodge a complaint with your country's data protection authority (in Spain, the <a href="https://www.aepd.es" rel="noopener">AEPD</a>).</p>
 
@@ -215,7 +235,7 @@
           <p>The game is not directed at children under 13 (or the minimum age set by your country's law) and we do not knowingly collect children's data. If you believe a child has sent us data, contact us and we will delete it.</p>
 
           <h2>8. App stores</h2>
-          <p>You download and install the game through the App Store (Apple), which processes your data under its own policy. We only receive aggregated download, sales and crash statistics from Apple, with no personal data.</p>
+          <p>You download the game from Apple’s App Store or Google Play. Each store handles your data under its own policy and provides download, sales and crash statistics. Invites work independently of your store account.</p>
           <p><strong>Game Center:</strong> if you are signed in to Game Center, the game sends Apple your achievements and your leaderboard scores (all-time fortune and this week’s earnings, as numbers) and reads your rank to show it to you. Apple handles this with your account and under its own policy; we don’t receive your identity or your Game Center data. You can sign out or limit who sees your profile in Settings › Game Center.</p>
 
           <h2>9. Changes to this policy</h2>
